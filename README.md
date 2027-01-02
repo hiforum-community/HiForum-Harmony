@@ -11,7 +11,7 @@
   1. 使用本地签名工具（如 DevEco Studio / 自签名工具）完成个人签名后安装；
   2. 开启开发者模式后通过命令行覆盖安装（保留已有登录态与设置）：
      ```bash
-     hdc install -r HiForum-Harmony-v0.1.3-api26-unsigned.hap
+     hdc install -r HiForum-Harmony-v0.1.4-api26-unsigned.hap
      ```
 
 ## 已支持社区
